@@ -1,0 +1,126 @@
+.work-section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  color: var(--console-text);
+  padding-top: 100px;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  color: var(--console-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.work-list {
+  border-left: 1px solid var(--console-primary);
+  padding-left: 1.5rem;
+}
+
+.work-item {
+  margin-bottom: 1.5rem;
+}
+
+.work-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: 'Courier New', monospace;
+}
+
+.work-header:hover {
+  background-color: rgba(76, 175, 80, 0.1);
+}
+
+.work-topic {
+  font-weight: bold;
+  color: var(--console-primary);
+}
+
+.work-details {
+  margin-left: 1.5rem;
+  border-left: 1px solid var(--console-primary);
+  padding-left: 1rem;
+  overflow: hidden;
+}
+
+.description {
+  margin: 1rem 0;
+  font-family: 'Courier New', monospace;
+  line-height: 1.6;
+  white-space: normal; /* Changed from nowrap */
+  word-wrap: break-word;
+}
+
+.description-line {
+  display: flex;
+  margin-bottom: 0.5rem;
+  white-space: normal; /* Changed from nowrap */
+  word-break: break-word;
+}
+
+.description-line .prompt {
+  flex-shrink: 0;
+  margin-right: 0.5rem;
+}
+
+.work-links {
+  margin-top: 1rem;
+}
+
+.link-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.link {
+  color: var(--console-secondary);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.link:hover {
+  text-decoration: underline;
+  color: var(--console-primary);
+}
+
+.cursor {
+  animation: blink 1s step-end infinite;
+  color: var(--console-primary);
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@media (max-width: 768px) {
+  .work-section {
+    padding: 1rem;
+  }
+  
+  .section-title {
+    font-size: 1.5rem;
+  }
+  
+  .work-list {
+    padding-left: 1rem;
+  }
+  
+  .work-details {
+    margin-left: 1rem;
+  }
+  
+  .description-line {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

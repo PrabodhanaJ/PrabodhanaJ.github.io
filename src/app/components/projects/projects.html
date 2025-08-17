@@ -1,0 +1,31 @@
+<section id="work" class="work-section">
+  <h2 class="section-title">
+    <span class="prompt">></span> My Previous Work
+  </h2>
+  
+  <div class="work-list">
+    <div class="work-item" *ngFor="let project of projects; let i = index">
+      <div class="work-header" (click)="toggleWork(i)">
+        <span class="prompt">$</span>
+        <span class="work-topic">{{project.topic}}</span>
+        <span class="cursor" *ngIf="activeIndex === i">_</span>
+      </div>
+      
+      <div class="work-details" 
+           [@expandCollapse]="activeIndex === i ? 'expanded' : 'collapsed'">
+        <div class="description" *ngIf="activeIndex === i" @fadeIn>
+          <div class="description-line" *ngFor="let line of project.description">
+            <span class="prompt">></span> {{line}}
+          </div>
+        </div>
+        
+        <div class="work-links" *ngIf="activeIndex === i && project.links.length > 0" @fadeIn>
+          <div class="link-item" *ngFor="let link of project.links">
+            <span class="prompt">></span>
+            <a [href]="link.url" target="_blank" class="link">{{link.name}}</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

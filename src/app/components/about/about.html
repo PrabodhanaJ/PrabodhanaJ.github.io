@@ -1,0 +1,51 @@
+<div class="profile-container">
+  <!-- Education Section -->
+  <section class="profile-section">
+    <h2 class="section-title">Education</h2>
+    <div class="timeline">
+      <div *ngFor="let edu of profileData.education; trackBy: trackByEducation" class="timeline-item">
+        <h3>{{ edu.institution }}</h3>
+        <div class="timeline-meta">
+          <span class="degree">{{ edu.degree }}</span>
+          <span class="duration">{{ edu.duration }}</span>
+        </div>
+        <ul class="details">
+          <li *ngFor="let detail of edu.details">{{ detail }}</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="profile-section">
+    <h2 class="section-title">Experience</h2>
+    <div class="timeline">
+      <div *ngFor="let exp of profileData.experience; trackBy: trackByExperience" class="timeline-item">
+        <h3>{{ exp.role }} <span class="company">@ {{ exp.company }}</span></h3>
+        <div class="timeline-meta">
+          <span class="duration">{{ exp.duration }}</span>
+        </div>
+        <ul class="responsibilities">
+          <li *ngFor="let responsibility of exp.responsibilities">{{ responsibility }}</li>
+        </ul>
+        <div class="tech-tags">
+          <span *ngFor="let tech of exp.technologies" class="tech-tag">{{ tech }}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section class="profile-section">
+    <h2 class="section-title">Certifications</h2>
+    <div class="certifications-grid">
+      <div *ngFor="let cert of profileData.certifications; trackBy: trackByCertification" class="certification-card">
+        <h3>{{ cert.title }}</h3>
+        <div class="cert-meta">
+          <span class="issuer">{{ cert.issuer }}</span>
+          <span class="date">{{ cert.date }}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

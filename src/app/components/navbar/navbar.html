@@ -1,0 +1,11 @@
+<nav class="navbar">
+  <div class="nav-container">
+    <a class="logo" href="#home">Prabodhana</a>
+    <div class="nav-links">
+      <a class="nav-link" [class.active]="activeSection === 'home'" (click)="scrollTo('home')">Home</a>
+      <a class="nav-link" [class.active]="activeSection === 'about'" (click)="scrollTo('about')">About</a>
+      <a class="nav-link" [class.active]="activeSection === 'projects'" (click)="scrollTo('projects')">My Works</a>
+      <a class="nav-link" [class.active]="activeSection === 'contact'" (click)="scrollTo('contact')">Contact Info</a>
+    </div>
+  </div>
+</nav>
